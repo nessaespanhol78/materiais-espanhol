@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script id="gate-cursos">(function(){var H="718f94d5db6313a0256c3480f48edcceb02450aad0bd4caeff7abc8c3ac13c61",K="cursos_ok";try{if(localStorage.getItem(K)===H)return}catch(e){}
+function r(x,n){return x>>>n|x<<32-n}
+function sha(s){s=unescape(encodeURIComponent(s));var m=Math.pow,M=m(2,32),i,j,w=[],a,b,c=[],h=[],k=[],p={},C=0;for(i=2;C<64;i++)if(!p[i]){for(j=i*i;j<313;j+=i)p[j]=i;h[C]=m(i,.5)*M|0;k[C++]=m(i,1/3)*M|0}
+var l=s.length;s+="\x80";while(s.length%64-56)s+="\x00";for(i=0;i<s.length;i++){j=s.charCodeAt(i);w[i>>2]|=j<<(3-i)%4*8}w[w.length]=l*8/M|0;w[w.length]=l*8|0;
+for(j=0;j<w.length;){var v=w.slice(j,j+=16),o=h;h=h.slice(0,8);for(i=0;i<64;i++){var q=v[i-15],t=v[i-2],a0=h[0],e0=h[4],t1=h[7]+(r(e0,6)^r(e0,11)^r(e0,25))+(e0&h[5]^~e0&h[6])+k[i]+(v[i]=i<16?v[i]:v[i-16]+(r(q,7)^r(q,18)^q>>>3)+v[i-7]+(r(t,17)^r(t,19)^t>>>10)|0),t2=(r(a0,2)^r(a0,13)^r(a0,22))+(a0&h[1]^a0&h[2]^h[1]&h[2]);h=[t1+t2|0].concat(h);h[4]=h[4]+t1|0}for(i=0;i<8;i++)h[i]=h[i]+o[i]|0}
+var out="";for(i=0;i<8;i++)for(j=3;j+1;j--){b=h[i]>>j*8&255;out+=(b<16?0:"")+b.toString(16)}return out}
+var st=document.createElement("style");st.textContent="html.lk body{visibility:hidden!important}#gc{position:fixed;inset:0;z-index:2147483647;background:#f4f8f5;display:flex;align-items:center;justify-content:center;font-family:'Open Sans',system-ui,sans-serif;padding:16px}#gc form{background:#fff;border-top:5px solid #1E7A3A;border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.15);padding:26px;max-width:340px;width:100%;text-align:center}#gc h1{margin:0 0 6px;font-size:1.3rem;color:#1E7A3A}#gc p{margin:0 0 14px;color:#5b6b61;font-size:.95rem}#gc input{width:100%;font:inherit;padding:11px;border:2px solid #dfe7e1;border-radius:10px;margin-bottom:10px}#gc button{font:inherit;font-weight:700;width:100%;padding:11px;border:0;border-radius:22px;background:#1E7A3A;color:#fff;cursor:pointer}#gc .er{color:#AA151B;font-weight:700;min-height:1.3em;margin-top:8px}";
+document.head.appendChild(st);document.documentElement.className+=" lk";
+function show(){var d=document.createElement("div");d.id="gc";d.innerHTML='<form><h1>Acceso restringido</h1><p>Escribe la contraseña de la profesora.</p><input type="password" autocomplete="current-password" aria-label="Contraseña"><button type="submit">Entrar</button><div class="er" aria-live="polite"></div></form>';document.documentElement.appendChild(d);var f=d.querySelector("form"),i=d.querySelector("input");i.focus();
+f.onsubmit=function(e){e.preventDefault();if(sha("ifb-cursos:"+i.value)===H){try{localStorage.setItem(K,H)}catch(x){}document.documentElement.className=document.documentElement.className.replace(" lk","");d.remove()}else{d.querySelector(".er").textContent="Contraseña incorrecta.";i.value="";i.focus()}}}
+if(document.body)show();else document.addEventListener("DOMContentLoaded",show)})();</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MÓDULO I — Español Básico · PROEJA en Marketing</title>
